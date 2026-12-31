@@ -14,11 +14,11 @@ analyses.
 REPOSITORY CONTENTS
 -------------------
 
-01_Heatmap_FearAcquisition.R
-  Generates descriptive heatmaps of spectral findings during fear acquisition.
+01_StackedBarplot_FearAcquisition.R
+  Generates descriptive stacked barplots of spectral findings during fear acquisition.
 
-02_Heatmap_FearExtinction.R
-  Generates descriptive heatmaps of spectral findings during extinction.
+02_StackedBarplots_FearExtinction.R
+  Generates descriptive stacked barplots of spectral findings during extinction.
 
 03_MetaAnalysis_FearAcquisition.R
   Calculates effect sizes and performs meta-analyses of fear acquisition
@@ -38,7 +38,7 @@ Data_MetaAnalysis_FearExtinc*
 ANALYTICAL APPROACH
 -------------------
 
-The descriptive heatmaps summarize the direction of reported spectral findings
+The descriptive stacked barplots summarize the direction of reported spectral findings
 (increase, decrease or no reported effect) across frequency bands. The number
 of studies not assessing each frequency band is displayed separately.
 
@@ -80,7 +80,7 @@ Instructions:
    containing the downloaded datasets. Verify that the input filenames
    specified in the scripts match the downloaded files. Adjust any output
    paths as necessary.
-5. Run the desired scripts. The heatmap scripts can be run independently; the
+5. Run the desired scripts. The stacked barplots scripts can be run independently; the
    meta-analysis scripts require the corresponding input datasets.
 
 The scripts are numbered to distinguish the descriptive visualizations from
